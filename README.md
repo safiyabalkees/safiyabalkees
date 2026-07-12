@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Safiya Balkees 👋
 
-<!--
-**safiyabalkees/safiyabalkees** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 About Me
+- 🎓 Computer Science Engineering Student
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and Software Development
+- 💻 I enjoy building applications, exploring new technologies, and solving real-world problems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 I'm currently working on
+- 🌊 **Release** – An emotion-focused interactive application built with Unity.
+
+### 🌱 I'm currently learning
+- Natural Language Processing (NLP)
+- Machine Learning
+- Deep Learning
+
+### 👯 I'm looking to collaborate on
+- AI & Machine Learning projects
+- Space technology and AI models for space applications
+- Open-source projects
